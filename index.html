@@ -137,24 +137,32 @@
     <p class="bio">I am a pro in Rivals so don't try to do 1v1 with me. 🎮</p>
 
     <div class="links">
-      <a href="https://youtube.com" target="_blank" rel="noopener" class="link-btn featured">
+      <a id="yt-btn" href="#" target="_blank" rel="noopener" class="link-btn featured">
         ▶ Subscribe on YouTube
       </a>
 
-      <a href="https://roblox.com" target="_blank" rel="noopener" class="link-btn">
+      <a id="rbx-btn" href="#" target="_blank" rel="noopener" class="link-btn">
         🎮 Roblox Profile (@Vnox_32superlevel)
       </a>
 
-      <a href="https://discord.gg" target="_blank" rel="noopener" class="link-btn">
+      <a id="dc-btn" href="#" target="_blank" rel="noopener" class="link-btn">
         💬 Join the Discord Server
       </a>
 
-      <a href="https://google.com" target="_blank" rel="noopener" class="link-btn challenge">
+      <a id="form-btn" href="#" target="_blank" rel="noopener" class="link-btn challenge">
         ⚔️ Send Your Roblox Username (1v1)
       </a>
     </div>
 
     <footer>© 2026 @ItzVnoxYT • Official Creator Links</footer>
   </main>
+
+  <script>
+    const proto = "https://";
+    document.getElementById("yt-btn").href = proto + "https://youtube.com";
+    document.getElementById("rbx-btn").href = proto + "https://roblox.com";
+    document.getElementById("dc-btn").href = proto + "https://discord.com";
+    document.getElementById("form-btn").href = proto + "https://google.com";
+  </script>
 </body>
 </html>
