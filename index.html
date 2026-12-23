@@ -1,168 +1,84 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ItzVnoxYT | Official Links &amp; Rivals 1v1</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>@Itz_Vnox Links</title>
   <style>
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+    * { box-sizing: border-box; }
 
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background: radial-gradient(circle at top, #172554 0%, #09090b 75%);
-      color: #ffffff;
       min-height: 100vh;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      padding: 24px 16px;
+      margin: 0;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      font-family: system-ui, sans-serif;
+      color: #fff;
+      background:
+        radial-gradient(circle at 15% 20%, #ff00b8 0, transparent 25%),
+        radial-gradient(circle at 85% 25%, #00d9ff 0, transparent 25%),
+        radial-gradient(circle at 50% 100%, #ff9d00 0, transparent 35%),
+        linear-gradient(135deg, #25104a, #701c91, #1746a2);
     }
 
-    .container {
-      width: 100%;
-      max-width: 420px;
+    main {
+      width: min(100%, 440px);
+      padding: 32px;
       text-align: center;
-    }
-
-    .avatar {
-      width: 96px;
-      height: 96px;
-      border-radius: 50%;
-      object-fit: cover;
-      border: 3px solid #3b82f6;
-      box-shadow: 0 0 24px rgba(59, 130, 246, 0.5);
-      margin-bottom: 14px;
-      background-color: #18181b;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 2rem;
-      font-weight: 800;
-      color: #60a5fa;
+      background: rgb(17 10 42 / 75%);
+      border: 2px solid rgb(255 255 255 / 25%);
+      border-radius: 28px;
+      box-shadow: 0 20px 60px rgb(0 0 0 / 35%);
     }
 
     h1 {
-      font-size: 1.5rem;
-      font-weight: 700;
-      letter-spacing: -0.02em;
-      margin-bottom: 6px;
+      margin: 0 0 8px;
+      font-size: 2rem;
+      background: linear-gradient(90deg, #ffec00, #ff55aa, #55dfff);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
     }
 
-    .badge {
-      display: inline-block;
-      background: rgba(59, 130, 246, 0.16);
-      border: 1px solid rgba(96, 165, 250, 0.35);
-      color: #93c5fd;
-      font-size: 0.78rem;
-      font-weight: 600;
-      padding: 4px 12px;
-      border-radius: 999px;
-      margin-bottom: 14px;
-    }
+    p { margin: 0 0 24px; color: #f1eaff; }
 
-    .bio {
-      font-size: 0.95rem;
-      color: #a1a1aa;
-      margin-bottom: 28px;
-      line-height: 1.4;
-    }
-
-    .links {
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-    }
-
-    .link-btn {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      width: 100%;
-      padding: 15px 20px;
-      background: rgba(255, 255, 255, 0.06);
-      border: 1px solid rgba(255, 255, 255, 0.12);
-      border-radius: 14px;
-      color: #ffffff;
+    a {
+      display: block;
+      margin: 12px 0;
+      padding: 15px 18px;
+      color: #fff;
+      font-weight: 800;
       text-decoration: none;
-      font-size: 1rem;
-      font-weight: 600;
-      backdrop-filter: blur(10px);
-      transition: transform 0.18s ease, background 0.18s ease, border-color 0.18s ease;
+      border-radius: 14px;
+      box-shadow: 0 8px 20px rgb(0 0 0 / 20%);
+      transition: transform .15s, filter .15s;
     }
 
-    .link-btn:hover {
-      transform: translateY(-2px);
-      background: rgba(59, 130, 246, 0.22);
-      border-color: #60a5fa;
+    a:nth-of-type(1) { background: linear-gradient(135deg, #ff003c, #ff6b35); }
+    a:nth-of-type(2) { background: linear-gradient(135deg, #8b5cff, #d14bff); }
+    a:nth-of-type(3) { background: linear-gradient(135deg, #5865f2, #9a64ff); }
+    a:nth-of-type(4) { background: linear-gradient(135deg, #00aaff, #00d4c8); }
+    a:nth-of-type(5) { background: linear-gradient(135deg, #29cc84, #b2ed3d); }
+
+    a:hover {
+      transform: translateY(-3px) scale(1.02);
+      filter: brightness(1.12);
     }
 
-    .link-btn.featured {
-      background: linear-gradient(135deg, #ef4444, #dc2626);
-      border: none;
-      box-shadow: 0 6px 20px rgba(239, 68, 68, 0.35);
-    }
-
-    .link-btn.featured:hover {
-      background: linear-gradient(135deg, #f87171, #ef4444);
-    }
-
-    .link-btn.challenge {
-      background: linear-gradient(135deg, #2563eb, #1d4ed8);
-      border: none;
-      box-shadow: 0 6px 20px rgba(37, 99, 235, 0.35);
-    }
-
-    .link-btn.challenge:hover {
-      background: linear-gradient(135deg, #3b82f6, #2563eb);
-    }
-
-    footer {
-      margin-top: 32px;
-      font-size: 0.8rem;
-      color: #71717a;
-    }
+    a:active { transform: scale(.98); }
   </style>
 </head>
 <body>
-  <main class="container">
-    <div class="avatar">V</div>
+  <main>
+    <h1>@Itz_Vnox</h1>
+    <p>Find me around the internet ✨</p>
 
-    <h1>@ItzVnoxYT</h1>
-    <div class="badge">⚔️ Rivals 1v1 Challenges: OPEN</div>
-    <p class="bio">I am a pro in Rivals so don't try to do 1v1 with me. 🎮</p>
-
-    <div class="links">
-      <a id="yt-btn" href="#" target="_blank" rel="noopener" class="link-btn featured">
-        ▶ Subscribe on YouTube
-      </a>
-
-      <a id="rbx-btn" href="#" target="_blank" rel="noopener" class="link-btn">
-        🎮 Roblox Profile (@Vnox_32superlevel)
-      </a>
-
-      <a id="dc-btn" href="#" target="_blank" rel="noopener" class="link-btn">
-        💬 Join the Discord Server
-      </a>
-
-      <a id="form-btn" href="#" target="_blank" rel="noopener" class="link-btn challenge">
-        ⚔️ Send Your Roblox Username (1v1)
-      </a>
-    </div>
-
-    <footer>© 2026 @ItzVnoxYT • Official Creator Links</footer>
+    <a href="https://youtube.com/@itzvnoxyt?si=zK0901sktOFU6vHn" target="_blank" rel="noopener noreferrer">▶ YouTube</a>
+    <a href="https://www.roblox.com/users/11513987867/profile?friendshipSourceType=PlayerSearch" target="_blank" rel="noopener noreferrer">🎮 Roblox Profile</a>
+    <a href="https://discord.gg/bHFYZDcqDf" target="_blank" rel="noopener noreferrer">💬 Join My Discord</a>
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLSc1X99V2t7apTG7nLKqhcw-nVk9W2qOty1XDHr6iqlU18cp2g/viewform?usp=dialog" target="_blank" rel="noopener noreferrer">⚔️ Challenge Me</a>
+    <a href="https://linktr.ee/vnox32superlevel?subscribe" target="_blank" rel="noopener noreferrer">🌟 Subscribe on Linktree</a>
   </main>
-
-  <script>
-    const p = "https://";
-    document.getElementById("yt-btn").href = p + "https://youtube.com" + "https://youtube.com/@itzvnoxyt?si=zK0901sktOFU6vHn";
-    document.getElementById("rbx-btn").href = p + "https://roblox.com" + "https://www.roblox.com/users/11513987867/profile?friendshipSourceType=PlayerSearch";
-    document.getElementById("dc-btn").href = p + "https://discord.com" + "https://discord.gg/bHFYZDcqDf";
-    document.getElementById("form-btn").href = p + "https://google.com" + "https://docs.google.com/forms/d/e/1FAIpQLSc1X99V2t7apTG7nLKqhcw-nVk9W2qOty1XDHr6iqlU18cp2g/viewform?usp=dialog";
-  </script>
 </body>
 </html>
